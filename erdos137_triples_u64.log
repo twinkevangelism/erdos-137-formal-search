@@ -1,0 +1,17 @@
+blocks_finished=32/537 seconds=20.87
+blocks_finished=64/537 seconds=35.1831
+blocks_finished=96/537 seconds=52.739
+blocks_finished=128/537 seconds=71.2557
+blocks_finished=160/537 seconds=92.5395
+blocks_finished=192/537 seconds=120.238
+blocks_finished=224/537 seconds=148.055
+blocks_finished=256/537 seconds=179.976
+blocks_finished=288/537 seconds=207.11
+blocks_finished=320/537 seconds=233.915
+blocks_finished=352/537 seconds=258.344
+blocks_finished=384/537 seconds=283.352
+blocks_finished=416/537 seconds=304.423
+blocks_finished=448/537 seconds=328.102
+blocks_finished=480/537 seconds=355.93
+blocks_finished=512/537 seconds=382.471
+endpoint=18446744073709551615 blocks=537 generated_with_overlap=11767447048 role_counts=2156710891,1930739505,1722904953 candidates=1427438430 adjacent_pairs=21 fails_at_2=0 hits=0 seconds=406.762
